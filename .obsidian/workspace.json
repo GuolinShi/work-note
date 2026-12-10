@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "工作/ZR-ERP/Vibe Coding 规范/个性化开发规范.md",
+                "file": "工作/ZR-ERP/AI readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "个性化开发规范"
+              "title": "AI readme"
             }
           }
         ]
@@ -208,8 +208,9 @@
   },
   "active": "ef4757dc0ed510ce",
   "lastOpenFiles": [
-    "工作/ZR-ERP/版本迭代/示例：2026-12-10：采购、提货优化（开发中）.md",
     "工作/ZR-ERP/Vibe Coding 规范/个性化开发规范.md",
+    "工作/ZR-ERP/AI readme.md",
+    "工作/ZR-ERP/版本迭代/示例：2026-12-10：采购、提货优化（开发中）.md",
     "工作/ZR-ERP/Vibe Coding 规范",
     "工作/卓锐/06-设计决策/对接领星-调拨单与FBA发货单同步-技术实现方案.md",
     "工作/ZR-ERP/未命名",
@@ -237,7 +238,6 @@
     "工作/卓锐/01-业务/销售/订单拆单分仓与合单流程.md",
     "工作/卓锐/01-业务/销售/订单审核与库存锁定流程.md",
     "工作/卓锐/01-业务/销售/订单接入与自动提交流程.md",
-    "工作/卓锐/01-业务/销售/销售.md",
     "工作/卓锐/01-业务/销售",
     "工作/卓锐/06-设计决策/nzp656D.tmp",
     "工作/卓锐/06-设计决策/06-设计决策.zip",
