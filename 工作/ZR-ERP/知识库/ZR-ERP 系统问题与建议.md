@@ -10,13 +10,13 @@ tags: [zr-erp]
 
 核查日期为 2026-12-10，仓库、工作树和 SHA 见 [[ZR-ERP 长期记忆]]。以下按业务影响排序。**代码已核实**指同一基线中能直接对出的判断或写入行为；**条件风险**指后果依赖并发、数据或环境；**回归缺口**来自项目交接记录。本次未连接运行环境。优先级为本次建议，验收用例尚待执行。
 
-### 1. 高 · 采购单批量财审筛掉全部正常候选单【代码已核实】
+### 1. 高 · 采购单批量财审筛掉全部正常候选单【已修复，待页面验收】
 
-采购后端部门审核通过写入字符串 `7`。同分支采购列表单笔按钮也认 `7`，但批量按钮可用性判断和提交前过滤均用 `FINANCE_APPROVAL`。拥有权限的财务人员可能逐笔可审，勾选同一批单据却无法操作。建议两个判断共用同一状态常量，按既有存储值修正。验收包含单张、多张全为 7、混入 5、无财审权限四种组合；核对按钮和实际提交 ID。[PurchaseStatusEnum.java 第 19 行](file:///D:/myProgram/workCode/zr/xzy-ai/xzy/xzy-erp-private/xzy-pms-api/src/main/java/com/xzy/erp/pms/enums/PurchaseStatusEnum.java) · [index.vue 第 246 行](file:///D:/myProgram/workCode/zr/xzy-erp-ui-2/xzy-erp-ui/src/views/scm/purchase/index.vue)；批量逻辑在同文件第 724、874 行。
+修复记录（2026-12-10）：采购批量按钮和提交前筛选已统一比较字符串 7。原问题：采购后端部门审核通过写入字符串 `7`。同分支采购列表单笔按钮也认 `7`，但批量按钮可用性判断和提交前过滤均用 `FINANCE_APPROVAL`。拥有权限的财务人员可能逐笔可审，勾选同一批单据却无法操作。建议两个判断共用同一状态常量，按既有存储值修正。验收包含单张、多张全为 7、混入 5、无财审权限四种组合；核对按钮和实际提交 ID。[PurchaseStatusEnum.java 第 19 行](file:///D:/myProgram/workCode/zr/xzy-ai/xzy/xzy-erp-private/xzy-pms-api/src/main/java/com/xzy/erp/pms/enums/PurchaseStatusEnum.java) · [index.vue 第 246 行](file:///D:/myProgram/workCode/zr/xzy-erp-ui-2/xzy-erp-ui/src/views/scm/purchase/index.vue)；批量逻辑在同文件第 724、874 行。
 
-### 2. 高 · 供应商报价进入财审后页面入口不显示【代码已核实】
+### 2. 高 · 供应商报价进入财审后页面入口不显示【已修复，待页面验收】
 
-后端部门通过写 `QuotationStatusEnum.FINANCE_AUDITING.getStatusValue()`，值为 `7`。前端行操作比较字面量 `FINANCE_AUDITING`。报价生效及价格同步都要等财审通过，这个入口会直接影响供应商报价更新。建议以持久化状态码统一判断。用有财审权限的账号从新建走完整两级审批，检验财审按钮、拒绝原因、重提及最终价格生效时间。[QuotationStatusEnum.java 第 14 行](file:///D:/myProgram/workCode/zr/xzy-ai/xzy/xzy-erp-private/xzy-pms-api/src/main/java/com/xzy/erp/pms/enums/QuotationStatusEnum.java) · [QuotationServiceImpl.java 第 398 行](file:///D:/myProgram/workCode/zr/xzy-ai/xzy/xzy-erp-public/xzy-pms/src/main/java/com/xzy/erp/pms/service/impl/QuotationServiceImpl.java) · [index.vue 第 77 行](file:///D:/myProgram/workCode/zr/xzy-erp-ui-2/xzy-erp-ui/src/views/scm/supply/quotation/index.vue)
+修复记录（2026-12-10）：报价财审入口已统一比较字符串 7。原问题：后端部门通过写 `QuotationStatusEnum.FINANCE_AUDITING.getStatusValue()`，值为 `7`。前端行操作比较字面量 `FINANCE_AUDITING`。报价生效及价格同步都要等财审通过，这个入口会直接影响供应商报价更新。建议以持久化状态码统一判断。用有财审权限的账号从新建走完整两级审批，检验财审按钮、拒绝原因、重提及最终价格生效时间。[QuotationStatusEnum.java 第 14 行](file:///D:/myProgram/workCode/zr/xzy-ai/xzy/xzy-erp-private/xzy-pms-api/src/main/java/com/xzy/erp/pms/enums/QuotationStatusEnum.java) · [QuotationServiceImpl.java 第 398 行](file:///D:/myProgram/workCode/zr/xzy-ai/xzy/xzy-erp-public/xzy-pms/src/main/java/com/xzy/erp/pms/service/impl/QuotationServiceImpl.java) · [index.vue 第 77 行](file:///D:/myProgram/workCode/zr/xzy-erp-ui-2/xzy-erp-ui/src/views/scm/supply/quotation/index.vue)
 
 ### 3. 高 · 采购财审字典脚本的重复执行条件错误【代码已核实】
 
