@@ -6,6 +6,7 @@
       {
         "id": "6789c784c478b74b",
         "type": "tabs",
+        "dimension": 76.40845070422534,
         "children": [
           {
             "id": "9aee1aa82e60b88d",
@@ -13,13 +14,37 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "工作/ZR-ERP/知识库/经典问题复盘/采购单同步乱序与 Spring 事务提交回调.md",
+                "file": "工作/ZR-ERP/版本迭代/2026-12-11 采购与提货优化（上线跟踪需求2）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "采购单同步乱序与 Spring 事务提交回调"
-            }
+              "title": "2026-12-11 采购与提货优化（上线跟踪需求2）"
+            },
+            "group": "870d7cada918c43a"
+          }
+        ]
+      },
+      {
+        "id": "714d39d3bab37947",
+        "type": "tabs",
+        "dimension": 23.591549295774648,
+        "children": [
+          {
+            "id": "a52ed94c9703e7f1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "工作/ZR-ERP/版本迭代/2026-12-11 采购与提货优化（上线跟踪需求2）.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2026-12-11 采购与提货优化（上线跟踪需求2） 的大纲"
+            },
+            "group": "870d7cada918c43a"
           }
         ]
       }
@@ -206,18 +231,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9aee1aa82e60b88d",
+  "active": "a52ed94c9703e7f1",
   "lastOpenFiles": [
+    "工作/ZR-ERP/Vibe Coding 规范/个性化开发规范.md",
+    "工作/ZR-ERP/AI readme.md",
+    "工作/ZR-ERP/知识库/ZR-ERP 长期记忆.md",
+    "工作/ZR-ERP/知识库/ZR-ERP 业务知识.md",
+    "工作/ZR-ERP/知识库/ZR-ERP 系统问题与建议.md",
     "工作/ZR-ERP/版本迭代/2026-12-11 采购与提货优化（上线跟踪需求2）.md",
     "工作/ZR-ERP/知识库/经典问题复盘/采购单同步乱序与 Spring 事务提交回调.md",
     "工作/ZR-ERP/知识库/经典问题复盘/经典问题复盘索引.md",
     "工作/ZR-ERP/知识库/经典问题复盘",
     "工作/ZR-ERP/版本迭代/示例：2026-12-10：采购、提货优化（开发中）.md",
-    "工作/ZR-ERP/知识库/ZR-ERP 业务知识.md",
-    "工作/ZR-ERP/知识库/ZR-ERP 系统问题与建议.md",
-    "工作/ZR-ERP/AI readme.md",
-    "工作/ZR-ERP/知识库/ZR-ERP 长期记忆.md",
-    "工作/ZR-ERP/Vibe Coding 规范/个性化开发规范.md",
     "工作/ZR-ERP/Vibe Coding 规范",
     "工作/卓锐/06-设计决策/对接领星-调拨单与FBA发货单同步-技术实现方案.md",
     "工作/ZR-ERP/知识库",
