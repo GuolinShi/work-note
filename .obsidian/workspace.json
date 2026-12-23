@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.5
+    "width": 425.5
   },
   "right": {
     "id": "b7650ae036f3da2c",
@@ -206,16 +206,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9aee1aa82e60b88d",
+  "active": "723fd72fd16f5a42",
   "lastOpenFiles": [
-    "工作/ZR-ERP/Vibe Coding 规范/个性化开发规范.md",
-    "工作/ZR-ERP/AI readme.md",
+    "工作/ZR-ERP/修复&优化记录",
     "工作/ZR-ERP/知识库/ZR-ERP 长期记忆.md",
     "工作/ZR-ERP/知识库/ZR-ERP 业务知识.md",
     "工作/ZR-ERP/知识库/ZR-ERP 系统问题与建议.md",
+    "工作/ZR-ERP/Vibe Coding 规范/个性化开发规范.md",
+    "工作/ZR-ERP/AGENTS.md",
+    "README.md",
+    "AGENTS.md",
     "工作/ZR-ERP/版本迭代/2026-12-11 采购与提货优化（上线跟踪需求2）.md",
-    "工作/ZR-ERP/知识库/经典问题复盘/采购单同步乱序与 Spring 事务提交回调.md",
     "工作/ZR-ERP/知识库/经典问题复盘/经典问题复盘索引.md",
+    "工作/ZR-ERP/知识库/经典问题复盘/采购单同步乱序与 Spring 事务提交回调.md",
     "工作/ZR-ERP/知识库/经典问题复盘",
     "工作/ZR-ERP/版本迭代/示例：2026-12-10：采购、提货优化（开发中）.md",
     "工作/ZR-ERP/Vibe Coding 规范",
@@ -236,9 +239,6 @@
     "工作/卓锐/01-业务/仓储/退货与退运流程.md",
     "工作/卓锐/01-业务/仓储/FBA与平台货件流程.md",
     "工作/卓锐/01-业务/仓储/发货与出库流程.md",
-    "工作/卓锐/90-待确认/对接领星-调拨单与FBA发货单同步-待确认问题清单.md",
-    "工作/卓锐/01-业务/仓储/__test__.md",
-    "工作/卓锐/01-业务/销售/B端订单流程.md",
     "工作/卓锐/01-业务/销售",
     "工作/卓锐/06-设计决策/nzp656D.tmp",
     "工作/卓锐/06-设计决策/06-设计决策.zip",
