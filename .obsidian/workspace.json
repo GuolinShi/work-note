@@ -6,7 +6,6 @@
       {
         "id": "6789c784c478b74b",
         "type": "tabs",
-        "dimension": 76.40845070422534,
         "children": [
           {
             "id": "9aee1aa82e60b88d",
@@ -20,31 +19,7 @@
               },
               "icon": "lucide-file",
               "title": "2026-12-11 采购与提货优化（上线跟踪需求2）"
-            },
-            "group": "870d7cada918c43a"
-          }
-        ]
-      },
-      {
-        "id": "714d39d3bab37947",
-        "type": "tabs",
-        "dimension": 23.591549295774648,
-        "children": [
-          {
-            "id": "a52ed94c9703e7f1",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "工作/ZR-ERP/版本迭代/2026-12-11 采购与提货优化（上线跟踪需求2）.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "2026-12-11 采购与提货优化（上线跟踪需求2） 的大纲"
-            },
-            "group": "870d7cada918c43a"
+            }
           }
         ]
       }
@@ -231,7 +206,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a52ed94c9703e7f1",
+  "active": "9aee1aa82e60b88d",
   "lastOpenFiles": [
     "工作/ZR-ERP/Vibe Coding 规范/个性化开发规范.md",
     "工作/ZR-ERP/AI readme.md",
