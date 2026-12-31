@@ -15,7 +15,10 @@
               "state": {
                 "file": "工作/ZR-ERP/AGENTS.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "AGENTS"
